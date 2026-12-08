@@ -2,9 +2,9 @@
 
 (formerly StudyLife)
 
-[![CI](https://github.com/lukislp/studylife-developers/actions/workflows/ci.yml/badge.svg)](https://github.com/lukislp/studylife-developers/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/lukislp/studylife-developers/badge)](https://scorecard.dev/viewer/?uri=github.com/lukislp/studylife-developers) [![CodeQL](https://github.com/lukislp/studylife-developers/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/lukislp/studylife-developers/security/code-scanning)
-[![Release](https://img.shields.io/github/v/release/lukislp/studylife-developers)](https://github.com/lukislp/studylife-developers/releases)
-[![License: AGPL-3.0](https://img.shields.io/github/license/lukislp/studylife-developers)](LICENSE)
+[![CI](https://github.com/lukislp/studyatrium-developers/actions/workflows/ci.yml/badge.svg)](https://github.com/lukislp/studyatrium-developers/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/lukislp/studyatrium-developers/badge)](https://scorecard.dev/viewer/?uri=github.com/lukislp/studyatrium-developers) [![CodeQL](https://github.com/lukislp/studyatrium-developers/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/lukislp/studyatrium-developers/security/code-scanning)
+[![Release](https://img.shields.io/github/v/release/lukislp/studyatrium-developers)](https://github.com/lukislp/studyatrium-developers/releases)
+[![License: AGPL-3.0](https://img.shields.io/github/license/lukislp/studyatrium-developers)](LICENSE)
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4)](https://dotnet.microsoft.com/)
 
 A developer portal for registering [StudyAtrium](https://github.com/lukislp/studylife) add-ons —
@@ -282,15 +282,17 @@ declared font is not served as `font/woff2`.
 
 Versions are cut by the [lktec-bot](https://github.com/lukislp/lktec-bot) App's release module from
 [Conventional Commit](https://www.conventionalcommits.org/) messages on `main` — see
-[the Releases page](https://github.com/lukislp/studylife-developers/releases) for the generated
+[the Releases page](https://github.com/lukislp/studyatrium-developers/releases) for the generated
 history. Each release publishes a multi-arch
 image to `ghcr.io/lukislp/studylife-developers`, tagged `latest` and `X.Y.Z`, with an SBOM and a
 SLSA provenance attestation attached and a Sigstore keyless signature on the manifest, and is
-gated on a Trivy scan finding no fixable `CRITICAL` vulnerability. Verify a tag before pulling:
+gated on a Trivy scan finding no fixable `CRITICAL` vulnerability. Verify a tag before pulling
+(the identity accepts both repository names: releases before the rename on 2026-12-08 were
+signed as `lukislp/studylife-developers`, later ones as `lukislp/studyatrium-developers`):
 
 ```bash
 cosign verify \
-  --certificate-identity-regexp '^https://github\.com/lukislp/studylife-developers/\.github/workflows/ci\.yml@refs/heads/main$' \
+  --certificate-identity-regexp '^https://github\.com/lukislp/(studyatrium|studylife)-developers/\.github/workflows/ci\.yml@refs/heads/main$' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
   ghcr.io/lukislp/studylife-developers:<tag>
 ```

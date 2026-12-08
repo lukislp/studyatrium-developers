@@ -8,6 +8,6 @@ metadata:
   namespace: flux-system
 spec:
   interval: 5m
-  url: https://github.com/lukislp/studylife-developers.git
+  url: https://github.com/lukislp/studyatrium-developers.git
   ref:
     branch: main
