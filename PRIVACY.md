@@ -53,4 +53,4 @@ Controller: the operator of your instance. Publisher: see the imprint at
 
 ## Source
 
-This portal is open source (AGPL-3.0): <https://github.com/lukislp/studylife-developers>.
+This portal is open source (AGPL-3.0): <https://github.com/lukislp/studyatrium-developers>.
