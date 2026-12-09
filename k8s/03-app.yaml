@@ -59,7 +59,7 @@ spec:
         seccompProfile: {type: RuntimeDefault}
       containers:
         - name: studylife-developers
-          image: ghcr.io/lukislp/studylife-developers:1.8.6 # set by the deploy-bump job (CI) on every release
+          image: ghcr.io/lukislp/studylife-developers:1.8.7 # set by the deploy-bump job (CI) on every release
           securityContext:
             allowPrivilegeEscalation: false
             capabilities: {drop: ["ALL"]}
