@@ -34,6 +34,7 @@ public static class ScopeCatalog
         new("Metrics.GetSummary", "Read metrics summary"),
         new("Metrics.GetAchievements", "Read achievements"),
         new("Settings.GetReminders", "Read your session reminder times"),
+        new("Assessments.GetAll", "Read course assessments and grading scheme"),
         new("WebhooksProxy.List", "List webhook registrations"),
         new("WebhooksProxy.Create", "Create webhook registrations"),
         new("WebhooksProxy.Delete", "Delete webhook registrations"),
